@@ -1,0 +1,329 @@
+[
+  {
+    "id": "frontend",
+    "title": "Frontend Developer",
+    "icon": "🖥️",
+    "description": "Build user interfaces and interactive web experiences",
+    "requiredSkills": ["HTML", "CSS", "JavaScript", "React", "TypeScript", "Git", "Responsive Design", "REST APIs"],
+    "nicehaveSkills": ["Vue.js", "Angular", "Next.js", "Webpack", "Testing (Jest)", "Figma"],
+    "averageSalary": "₹6-18 LPA",
+    "demandLevel": "High",
+    "roadmap": [
+      { "step": 1, "title": "Master HTML & CSS", "duration": "4 weeks", "resources": [
+        { "name": "MDN Web Docs", "url": "https://developer.mozilla.org/en-US/" },
+        { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org/" },
+        { "name": "CSS Tricks", "url": "https://css-tricks.com/" }
+      ]},
+      { "step": 2, "title": "JavaScript Fundamentals", "duration": "6 weeks", "resources": [
+        { "name": "javascript.info", "url": "https://javascript.info/" },
+        { "name": "Eloquent JavaScript", "url": "https://eloquentjavascript.net/" },
+        { "name": "W3Schools", "url": "https://www.w3schools.com/" }
+      ]},
+      { "step": 3, "title": "React.js", "duration": "6 weeks", "resources": [
+        { "name": "React Official Docs", "url": "https://react.dev/" },
+        { "name": "Scrimba React Course", "url": "https://scrimba.com/" },
+        { "name": "Frontend Mentor", "url": "https://www.frontendmentor.io/" }
+      ]},
+      { "step": 4, "title": "TypeScript & Advanced JS", "duration": "4 weeks", "resources": [
+        { "name": "TypeScript Docs", "url": "https://www.typescriptlang.org/docs/" },
+        { "name": "Frontend Masters", "url": "https://frontendmasters.com/" },
+        { "name": "Mimo", "url": "https://mimo.org/" }
+      ]},
+      { "step": 5, "title": "Build Projects", "duration": "4 weeks", "resources": [
+        { "name": "GitHub", "url": "https://github.com/" },
+        { "name": "Frontend Mentor", "url": "https://www.frontendmentor.io/" },
+        { "name": "LeetCode", "url": "https://leetcode.com/" }
+      ]},
+      { "step": 6, "title": "Soft Skills & Professional Dev", "duration": "Ongoing", "resources": [
+        { "name": "LinkedIn Learning", "url": "https://www.linkedin.com/learning/" },
+        { "name": "Coursera Communication", "url": "https://www.coursera.org/" }
+      ]}
+    ],
+    "projects": [
+      "Personal Portfolio Website",
+      "E-Commerce Product Page",
+      "Weather App with API",
+      "Task Management Dashboard"
+    ],
+    "softSkills": ["Communication", "Attention to Detail", "Creativity", "Team Collaboration"],
+    "platforms": {
+      "practice": [
+        { "name": "LeetCode", "url": "https://leetcode.com/" },
+        { "name": "Frontend Mentor", "url": "https://www.frontendmentor.io/" }
+      ],
+      "learn": [
+        { "name": "Udemy", "url": "https://www.udemy.com/" },
+        { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org/" },
+        { "name": "Scrimba", "url": "https://scrimba.com/" }
+      ],
+      "community": [
+        { "name": "Stack Overflow", "url": "https://stackoverflow.com/" },
+        { "name": "Dev.to", "url": "https://dev.to/" },
+        { "name": "GitHub", "url": "https://github.com/" }
+      ]
+    }
+  },
+  {
+    "id": "backend",
+    "title": "Backend Developer",
+    "icon": "⚙️",
+    "description": "Design and build server-side logic, APIs, and databases",
+    "requiredSkills": ["Node.js", "Python", "SQL", "REST APIs", "Git", "Linux", "Authentication", "Database Design"],
+    "nicehaveSkills": ["Docker", "Redis", "GraphQL", "AWS", "MongoDB", "Express.js"],
+    "averageSalary": "₹7-20 LPA",
+    "demandLevel": "High",
+    "roadmap": [
+      { "step": 1, "title": "Programming Fundamentals (Python/Node)", "duration": "6 weeks", "resources": [
+        { "name": "CS50", "url": "https://cs50.harvard.edu/" },
+        { "name": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/" },
+        { "name": "W3Schools", "url": "https://www.w3schools.com/" }
+      ]},
+      { "step": 2, "title": "Databases & SQL", "duration": "4 weeks", "resources": [
+        { "name": "PostgreSQL Tutorial", "url": "https://www.postgresqltutorial.com/" },
+        { "name": "SQLZoo", "url": "https://sqlzoo.net/" },
+        { "name": "SQLBOLT", "url": "https://sqlbolt.com/" }
+      ]},
+      { "step": 3, "title": "REST API Development", "duration": "5 weeks", "resources": [
+        { "name": "Express.js Docs", "url": "https://expressjs.com/" },
+        { "name": "FastAPI Docs", "url": "https://fastapi.tiangolo.com/" },
+        { "name": "Frontend Masters", "url": "https://frontendmasters.com/" }
+      ]},
+      { "step": 4, "title": "Authentication & Security", "duration": "3 weeks", "resources": [
+        { "name": "OWASP", "url": "https://owasp.org/" },
+        { "name": "JWT.io", "url": "https://jwt.io/" },
+        { "name": "Auth0 Docs", "url": "https://auth0.com/docs/" }
+      ]},
+      { "step": 5, "title": "Cloud & Deployment", "duration": "4 weeks", "resources": [
+        { "name": "AWS Free Tier", "url": "https://aws.amazon.com/free/" },
+        { "name": "Heroku Docs", "url": "https://devcenter.heroku.com/" },
+        { "name": "Railway", "url": "https://railway.app/" }
+      ]},
+      { "step": 6, "title": "Soft Skills & Communication", "duration": "Ongoing", "resources": [
+        { "name": "Toastmasters", "url": "https://www.toastmasters.org/" },
+        { "name": "LinkedIn Learning", "url": "https://www.linkedin.com/learning/" }
+      ]}
+    ],
+    "projects": [
+      "REST API for a Blog Platform",
+      "User Authentication System",
+      "Real-time Chat Backend",
+      "E-Commerce Order Management API"
+    ],
+    "softSkills": ["Problem Solving", "Analytical Thinking", "Communication", "Documentation"],
+    "platforms": {
+      "practice": [
+        { "name": "LeetCode", "url": "https://leetcode.com/" },
+        { "name": "HackerRank", "url": "https://www.hackerrank.com/" },
+        { "name": "Codeforces", "url": "https://codeforces.com/" }
+      ],
+      "learn": [
+        { "name": "Udemy", "url": "https://www.udemy.com/" },
+        { "name": "Coursera", "url": "https://www.coursera.org/" },
+        { "name": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/" }
+      ],
+      "community": [
+        { "name": "Stack Overflow", "url": "https://stackoverflow.com/" },
+        { "name": "Reddit r/backend", "url": "https://www.reddit.com/r/backend/" },
+        { "name": "GitHub", "url": "https://github.com/" }
+      ]
+    }
+  },
+  {
+    "id": "fullstack",
+    "title": "Full Stack Developer",
+    "icon": "🔗",
+    "description": "Work across both frontend and backend to build complete applications",
+    "requiredSkills": ["HTML", "CSS", "JavaScript", "React", "Node.js", "SQL", "REST APIs", "Git", "MongoDB"],
+    "nicehaveSkills": ["TypeScript", "Docker", "AWS", "GraphQL", "Testing", "CI/CD"],
+    "averageSalary": "₹8-25 LPA",
+    "demandLevel": "Very High",
+    "roadmap": [
+      { "step": 1, "title": "Frontend Basics (HTML/CSS/JS)", "duration": "6 weeks", "resources": [
+        { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org/" },
+        { "name": "The Odin Project", "url": "https://www.theodinproject.com/" },
+        { "name": "MDN", "url": "https://developer.mozilla.org/en-US/" }
+      ]},
+      { "step": 2, "title": "React.js", "duration": "5 weeks", "resources": [
+        { "name": "Scrimba", "url": "https://scrimba.com/" },
+        { "name": "React Docs", "url": "https://react.dev/" },
+        { "name": "Simplilearn", "url": "https://www.simplilearn.com/free-full-stack-java-developer-course-skillup" }
+      ]},
+      { "step": 3, "title": "Backend with Node.js & Express", "duration": "5 weeks", "resources": [
+        { "name": "Node.js Docs", "url": "https://nodejs.org/en/docs/" },
+        { "name": "Express Guide", "url": "https://expressjs.com/en/guide/routing.html" },
+        { "name": "MyGreatLearning", "url": "https://www.mygreatlearning.com/academy/learn-for-free/courses/become-full-stack-developer" }
+      ]},
+      { "step": 4, "title": "Databases (SQL + MongoDB)", "duration": "4 weeks", "resources": [
+        { "name": "MongoDB University", "url": "https://university.mongodb.com/" },
+        { "name": "SQLZoo", "url": "https://sqlzoo.net/" },
+        { "name": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/" }
+      ]},
+      { "step": 5, "title": "Full Stack Projects", "duration": "6 weeks", "resources": [
+        { "name": "GitHub", "url": "https://github.com/" },
+        { "name": "Coursera Full Stack", "url": "https://www.coursera.org/specializations/meta-full-stack-developer" },
+        { "name": "Dev.to", "url": "https://dev.to/" }
+      ]},
+      { "step": 6, "title": "Deployment & DevOps Basics", "duration": "3 weeks", "resources": [
+        { "name": "Vercel", "url": "https://vercel.com/" },
+        { "name": "Render", "url": "https://render.com/" },
+        { "name": "Railway", "url": "https://railway.app/" }
+      ]}
+    ],
+    "projects": [
+      "Full Stack Blog App",
+      "Social Media Clone",
+      "Project Management Tool",
+      "Real-time Chat App"
+    ],
+    "softSkills": ["Versatility", "Problem Solving", "Time Management", "Communication"],
+    "platforms": {
+      "practice": [
+        { "name": "LeetCode", "url": "https://leetcode.com/" },
+        { "name": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/" },
+        { "name": "Frontend Mentor", "url": "https://www.frontendmentor.io/" }
+      ],
+      "learn": [
+        { "name": "The Odin Project", "url": "https://www.theodinproject.com/" },
+        { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org/" },
+        { "name": "Udemy", "url": "https://www.udemy.com/" }
+      ],
+      "community": [
+        { "name": "Stack Overflow", "url": "https://stackoverflow.com/" },
+        { "name": "GitHub", "url": "https://github.com/" },
+        { "name": "Dev.to", "url": "https://dev.to/" }
+      ]
+    }
+  },
+  {
+    "id": "aws",
+    "title": "AWS Cloud Engineer",
+    "icon": "☁️",
+    "description": "Design and manage scalable cloud infrastructure on AWS",
+    "requiredSkills": ["AWS", "Linux", "Networking", "Python", "Terraform", "Docker", "Security", "Monitoring"],
+    "nicehaveSkills": ["Kubernetes", "Ansible", "CI/CD", "Serverless", "Cost Optimization"],
+    "averageSalary": "₹10-30 LPA",
+    "demandLevel": "Very High",
+    "roadmap": [
+      { "step": 1, "title": "Linux & Networking Fundamentals", "duration": "4 weeks", "resources": [
+        { "name": "Linux Journey", "url": "https://linuxjourney.com/" },
+        { "name": "NetworkChuck", "url": "https://www.youtube.com/@NetworkChuck" },
+        { "name": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/" }
+      ]},
+      { "step": 2, "title": "AWS Core Services", "duration": "6 weeks", "resources": [
+        { "name": "AWS Free Tier", "url": "https://aws.amazon.com/free/" },
+        { "name": "AWS Training", "url": "https://aws.amazon.com/training/digital/" },
+        { "name": "Codecademy AWS", "url": "https://www.codecademy.com/learn/ext-paths/saa-c03-aws-certified-solutions-architect-associate" }
+      ]},
+      { "step": 3, "title": "Infrastructure as Code (Terraform)", "duration": "4 weeks", "resources": [
+        { "name": "Terraform Docs", "url": "https://developer.hashicorp.com/terraform/docs" },
+        { "name": "HashiCorp Learn", "url": "https://developer.hashicorp.com/terraform/tutorials" },
+        { "name": "Intellipaat AWS", "url": "https://intellipaat.com/academy/course/aws-free-course" }
+      ]},
+      { "step": 4, "title": "Docker & Containers", "duration": "3 weeks", "resources": [
+        { "name": "Docker Docs", "url": "https://docs.docker.com/" },
+        { "name": "Play with Docker", "url": "https://labs.play-with-docker.com/" },
+        { "name": "TechWorld with Nana", "url": "https://www.youtube.com/@TechWorldwithNana" }
+      ]},
+      { "step": 5, "title": "AWS Certification (SAA)", "duration": "8 weeks", "resources": [
+        { "name": "AWS Training", "url": "https://aws.amazon.com/training/digital/" },
+        { "name": "Tutorials Dojo", "url": "https://tutorialsdojo.com/" },
+        { "name": "Stephane Maarek", "url": "https://www.udemy.com/user/stephane-maarek/" }
+      ]},
+      { "step": 6, "title": "Communication & Documentation", "duration": "Ongoing", "resources": [
+        { "name": "Confluence", "url": "https://www.atlassian.com/software/confluence" },
+        { "name": "Notion", "url": "https://www.notion.so/" },
+        { "name": "Technical Writing", "url": "https://developers.google.com/tech-writing" }
+      ]}
+    ],
+    "projects": [
+      "Deploy a 3-Tier Web App on AWS",
+      "Serverless API with Lambda",
+      "CI/CD Pipeline with CodePipeline",
+      "Infrastructure Monitoring Dashboard"
+    ],
+    "softSkills": ["Problem Solving", "Documentation", "Communication", "Incident Management"],
+    "platforms": {
+      "practice": [
+        { "name": "AWS Free Tier", "url": "https://aws.amazon.com/free/" },
+        { "name": "A Cloud Guru Labs", "url": "https://www.pluralsight.com/cloud-guru" },
+        { "name": "Qwiklabs", "url": "https://www.cloudskillsboost.google/" }
+      ],
+      "learn": [
+        { "name": "Udemy", "url": "https://www.udemy.com/" },
+        { "name": "A Cloud Guru", "url": "https://www.pluralsight.com/cloud-guru" },
+        { "name": "Linux Foundation", "url": "https://training.linuxfoundation.org/" }
+      ],
+      "community": [
+        { "name": "r/aws", "url": "https://www.reddit.com/r/aws/" },
+        { "name": "Cloud Slack", "url": "https://og-aws.slack.com/" },
+        { "name": "TechWorld with Nana", "url": "https://www.youtube.com/@TechWorldwithNana" }
+      ]
+    }
+  },
+  {
+    "id": "software",
+    "title": "Software Engineer",
+    "icon": "💻",
+    "description": "Design, develop, and maintain high-quality software systems",
+    "requiredSkills": ["Data Structures", "Algorithms", "OOP", "Git", "Problem Solving", "System Design", "Testing", "Java/Python/C++"],
+    "nicehaveSkills": ["Design Patterns", "Microservices", "Cloud", "CI/CD", "Agile/Scrum"],
+    "averageSalary": "₹8-30 LPA",
+    "demandLevel": "Very High",
+    "roadmap": [
+      { "step": 1, "title": "Programming Language Mastery", "duration": "6 weeks", "resources": [
+        { "name": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/" },
+        { "name": "TakeUForward", "url": "https://takeuforward.org/" },
+        { "name": "CS50", "url": "https://cs50.harvard.edu/" }
+      ]},
+      { "step": 2, "title": "Data Structures & Algorithms", "duration": "12 weeks", "resources": [
+        { "name": "LeetCode", "url": "https://leetcode.com/" },
+        { "name": "TakeUForward", "url": "https://takeuforward.org/" },
+        { "name": "Striver's SDE Sheet", "url": "https://takeuforward.org/interviews/strivers-sde-sheet-top-coding-interview-problems/" }
+      ]},
+      { "step": 3, "title": "Object Oriented Programming", "duration": "4 weeks", "resources": [
+        { "name": "GeeksforGeeks OOP", "url": "https://www.geeksforgeeks.org/object-oriented-programming-oops-concept-in-java/" },
+        { "name": "Refactoring.Guru", "url": "https://refactoring.guru/" },
+        { "name": "MyGreatLearning", "url": "https://www.mygreatlearning.com/academy/learn-for-free/courses/become-full-stack-developer" }
+      ]},
+      { "step": 4, "title": "System Design", "duration": "6 weeks", "resources": [
+        { "name": "Grokking System Design", "url": "https://www.designgurus.io/course/grokking-the-system-design-interview" },
+        { "name": "ByteByteGo", "url": "https://bytebytego.com/" },
+        { "name": "System Design Primer", "url": "https://github.com/donnemartin/system-design-primer" }
+      ]},
+      { "step": 5, "title": "Internship / Open Source Contribution", "duration": "3 months", "resources": [
+        { "name": "GitHub", "url": "https://github.com/" },
+        { "name": "GSoC", "url": "https://summerofcode.withgoogle.com/" },
+        { "name": "Internshala", "url": "https://internshala.com/" }
+      ]},
+      { "step": 6, "title": "Interview Preparation & Soft Skills", "duration": "4 weeks", "resources": [
+        { "name": "LeetCode", "url": "https://leetcode.com/" },
+        { "name": "InterviewBit", "url": "https://www.interviewbit.com/" },
+        { "name": "LinkedIn", "url": "https://www.linkedin.com/" }
+      ]}
+    ],
+    "projects": [
+      "Library Management System",
+      "Mini Compiler / Interpreter",
+      "Distributed Systems Project",
+      "Algorithmic Problem Set"
+    ],
+    "softSkills": ["Analytical Thinking", "Communication", "Teamwork", "Continuous Learning"],
+    "platforms": {
+      "practice": [
+        { "name": "LeetCode", "url": "https://leetcode.com/" },
+        { "name": "Codeforces", "url": "https://codeforces.com/" },
+        { "name": "HackerRank", "url": "https://www.hackerrank.com/" }
+      ],
+      "learn": [
+        { "name": "GeeksforGeeks", "url": "https://www.geeksforgeeks.org/" },
+        { "name": "TakeUForward", "url": "https://takeuforward.org/" },
+        { "name": "Coursera", "url": "https://www.coursera.org/" }
+      ],
+      "community": [
+        { "name": "Stack Overflow", "url": "https://stackoverflow.com/" },
+        { "name": "GitHub", "url": "https://github.com/" },
+        { "name": "Codeforces", "url": "https://codeforces.com/" }
+      ]
+    }
+  }
+]

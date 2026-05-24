@@ -1,0 +1,87 @@
+[
+  {
+    "id": "q1",
+    "category": "javascript",
+    "question": "Which keyword is used to declare a constant in JavaScript?",
+    "options": ["var", "let", "const", "static"],
+    "answer": 2,
+    "explanation": "'const' is used to declare constants that cannot be reassigned."
+  },
+  {
+    "id": "q2",
+    "category": "javascript",
+    "question": "What does 'DOM' stand for?",
+    "options": ["Document Object Model", "Data Object Management", "Dynamic Object Map", "Document Oriented Mapping"],
+    "answer": 0,
+    "explanation": "DOM stands for Document Object Model, which represents the HTML document as a tree structure."
+  },
+  {
+    "id": "q3",
+    "category": "react",
+    "question": "What hook is used to manage state in a functional React component?",
+    "options": ["useEffect", "useRef", "useState", "useContext"],
+    "answer": 2,
+    "explanation": "useState hook allows you to add state to functional components."
+  },
+  {
+    "id": "q4",
+    "category": "react",
+    "question": "What does JSX stand for?",
+    "options": ["JavaScript XML", "Java Syntax Extension", "JavaScript Extension", "JSON XML"],
+    "answer": 0,
+    "explanation": "JSX stands for JavaScript XML - a syntax extension for JavaScript used in React."
+  },
+  {
+    "id": "q5",
+    "category": "node",
+    "question": "Which module is used to create an HTTP server in Node.js?",
+    "options": ["fs", "path", "http", "server"],
+    "answer": 2,
+    "explanation": "The 'http' module in Node.js provides utilities to create HTTP servers."
+  },
+  {
+    "id": "q6",
+    "category": "node",
+    "question": "What is npm?",
+    "options": ["Node Package Manager", "New Programming Method", "Node Processing Module", "Network Package Monitor"],
+    "answer": 0,
+    "explanation": "npm stands for Node Package Manager, used to manage JavaScript packages."
+  },
+  {
+    "id": "q7",
+    "category": "css",
+    "question": "Which CSS property is used to change text color?",
+    "options": ["font-color", "text-color", "color", "foreground-color"],
+    "answer": 2,
+    "explanation": "The 'color' property in CSS is used to set the text color of an element."
+  },
+  {
+    "id": "q8",
+    "category": "database",
+    "question": "What does SQL stand for?",
+    "options": ["Structured Query Language", "Simple Query Language", "Sequential Query Logic", "Standard Query Loop"],
+    "answer": 0,
+    "explanation": "SQL stands for Structured Query Language, used to manage relational databases."
+  },
+  {
+    "id": "q9",
+    "category": "general",
+    "question": "What is an API?",
+    "options": [
+      "Automated Programming Interface",
+      "Application Programming Interface",
+      "Advanced Protocol Integration",
+      "Application Protocol Interchange"
+    ],
+    "answer": 1,
+    "explanation": "API stands for Application Programming Interface - a way for applications to communicate with each other."
+  },
+  {
+    "id": "q10",
+    "category": "git",
+    "question": "Which Git command is used to save changes to the local repository?",
+    "options": ["git push", "git pull", "git commit", "git save"],
+    "answer": 2,
+    "explanation": "'git commit' records changes to the repository with a descriptive message."
+  }
+]

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "q_reas_1",
+    "question": "Hot is to Cold as Day is to ?",
+    "options": [
+      "Sun",
+      "Evening",
+      "Night",
+      "Morning"
+    ],
+    "answer": "Night",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "q_reas_2",
+    "question": "Find the next letter in the series: E, F, G, H, ?",
+    "options": [
+      "K",
+      "I",
+      "J",
+      "H"
+    ],
+    "answer": "I",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_3",
+    "question": "Find the next letter in the series: B, C, D, E, ?",
+    "options": [
+      "F",
+      "H",
+      "E",
+      "G"
+    ],
+    "answer": "F",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_4",
+    "question": "Find the next number in the series: 9, 13, 17, 21, ?",
+    "options": [
+      "29",
+      "25",
+      "21",
+      "33"
+    ],
+    "answer": "25",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "q_reas_5",
+    "question": "Car is to Road as Train is to ?",
+    "options": [
+      "Track",
+      "Station",
+      "Rail",
+      "Engine"
+    ],
+    "answer": "Track",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_6",
+    "question": "Find the next letter in the series: E, F, G, H, ?",
+    "options": [
+      "K",
+      "I",
+      "J",
+      "H"
+    ],
+    "answer": "I",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "q_reas_7",
+    "question": "Book is to Read as Pen is to ?",
+    "options": [
+      "Draw",
+      "Paper",
+      "Write",
+      "Ink"
+    ],
+    "answer": "Write",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_8",
+    "question": "Dog is to Puppy as Cat is to ?",
+    "options": [
+      "Kitten",
+      "Cub",
+      "Foal",
+      "Calf"
+    ],
+    "answer": "Kitten",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_9",
+    "question": "Find the next number in the series: 8, 12, 16, 20, ?",
+    "options": [
+      "28",
+      "24",
+      "32",
+      "20"
+    ],
+    "answer": "24",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "q_reas_10",
+    "question": "Find the next letter in the series: D, F, H, J, ?",
+    "options": [
+      "L",
+      "K",
+      "N",
+      "M"
+    ],
+    "answer": "L",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "q_reas_11",
+    "question": "Car is to Road as Train is to ?",
+    "options": [
+      "Engine",
+      "Station",
+      "Track",
+      "Rail"
+    ],
+    "answer": "Track",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "q_reas_12",
+    "question": "Car is to Road as Train is to ?",
+    "options": [
+      "Rail",
+      "Station",
+      "Engine",
+      "Track"
+    ],
+    "answer": "Track",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "q_reas_13",
+    "question": "Find the next number in the series: 10, 14, 18, 22, ?",
+    "options": [
+      "26",
+      "34",
+      "30",
+      "22"
+    ],
+    "answer": "26",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "q_reas_14",
+    "question": "Hot is to Cold as Day is to ?",
+    "options": [
+      "Sun",
+      "Night",
+      "Evening",
+      "Morning"
+    ],
+    "answer": "Night",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_15",
+    "question": "Find the next letter in the series: E, G, I, K, ?",
+    "options": [
+      "O",
+      "M",
+      "N",
+      "L"
+    ],
+    "answer": "M",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_16",
+    "question": "Find the next number in the series: 6, 8, 10, 12, ?",
+    "options": [
+      "14",
+      "12",
+      "18",
+      "16"
+    ],
+    "answer": "14",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "q_reas_17",
+    "question": "Find the next number in the series: 4, 8, 12, 16, ?",
+    "options": [
+      "16",
+      "28",
+      "24",
+      "20"
+    ],
+    "answer": "20",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_18",
+    "question": "Find the next number in the series: 3, 8, 13, 18, ?",
+    "options": [
+      "28",
+      "18",
+      "23",
+      "33"
+    ],
+    "answer": "23",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "q_reas_19",
+    "question": "Hot is to Cold as Day is to ?",
+    "options": [
+      "Morning",
+      "Night",
+      "Evening",
+      "Sun"
+    ],
+    "answer": "Night",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "q_reas_20",
+    "question": "Find the next letter in the series: B, C, D, E, ?",
+    "options": [
+      "H",
+      "E",
+      "G",
+      "F"
+    ],
+    "answer": "F",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "q_reas_21",
+    "question": "Find the next number in the series: 8, 11, 14, 17, ?",
+    "options": [
+      "20",
+      "26",
+      "17",
+      "23"
+    ],
+    "answer": "20",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "q_reas_22",
+    "question": "Find the next number in the series: 3, 5, 7, 9, ?",
+    "options": [
+      "11",
+      "13",
+      "9",
+      "15"
+    ],
+    "answer": "11",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "q_reas_23",
+    "question": "Find the next letter in the series: C, E, G, I, ?",
+    "options": [
+      "M",
+      "J",
+      "K",
+      "L"
+    ],
+    "answer": "K",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "q_reas_24",
+    "question": "Hot is to Cold as Day is to ?",
+    "options": [
+      "Night",
+      "Evening",
+      "Morning",
+      "Sun"
+    ],
+    "answer": "Night",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_25",
+    "question": "Find the next letter in the series: C, D, E, F, ?",
+    "options": [
+      "I",
+      "G",
+      "F",
+      "H"
+    ],
+    "answer": "G",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_26",
+    "question": "Find the next letter in the series: A, C, E, G, ?",
+    "options": [
+      "H",
+      "K",
+      "I",
+      "J"
+    ],
+    "answer": "I",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_27",
+    "question": "Find the next letter in the series: C, D, E, F, ?",
+    "options": [
+      "F",
+      "H",
+      "I",
+      "G"
+    ],
+    "answer": "G",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "q_reas_28",
+    "question": "Find the next letter in the series: C, D, E, F, ?",
+    "options": [
+      "I",
+      "F",
+      "H",
+      "G"
+    ],
+    "answer": "G",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_29",
+    "question": "Find the next letter in the series: E, G, I, K, ?",
+    "options": [
+      "M",
+      "O",
+      "N",
+      "L"
+    ],
+    "answer": "M",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "q_reas_30",
+    "question": "Hot is to Cold as Day is to ?",
+    "options": [
+      "Night",
+      "Sun",
+      "Morning",
+      "Evening"
+    ],
+    "answer": "Night",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_31",
+    "question": "Find the next letter in the series: D, E, F, G, ?",
+    "options": [
+      "G",
+      "J",
+      "H",
+      "I"
+    ],
+    "answer": "H",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_32",
+    "question": "Find the next letter in the series: D, F, H, J, ?",
+    "options": [
+      "K",
+      "M",
+      "L",
+      "N"
+    ],
+    "answer": "L",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "q_reas_33",
+    "question": "Find the next number in the series: 4, 9, 14, 19, ?",
+    "options": [
+      "19",
+      "29",
+      "24",
+      "34"
+    ],
+    "answer": "24",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_34",
+    "question": "Find the next number in the series: 7, 9, 11, 13, ?",
+    "options": [
+      "15",
+      "17",
+      "13",
+      "19"
+    ],
+    "answer": "15",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_35",
+    "question": "Find the next letter in the series: D, F, H, J, ?",
+    "options": [
+      "L",
+      "M",
+      "N",
+      "K"
+    ],
+    "answer": "L",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_36",
+    "question": "Doctor is to Hospital as Teacher is to ?",
+    "options": [
+      "Class",
+      "School",
+      "Student",
+      "Book"
+    ],
+    "answer": "School",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_37",
+    "question": "Doctor is to Hospital as Teacher is to ?",
+    "options": [
+      "School",
+      "Student",
+      "Book",
+      "Class"
+    ],
+    "answer": "School",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_38",
+    "question": "Find the next number in the series: 7, 11, 15, 19, ?",
+    "options": [
+      "27",
+      "19",
+      "23",
+      "31"
+    ],
+    "answer": "23",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_39",
+    "question": "Book is to Read as Pen is to ?",
+    "options": [
+      "Paper",
+      "Ink",
+      "Draw",
+      "Write"
+    ],
+    "answer": "Write",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "q_reas_40",
+    "question": "Find the next number in the series: 8, 10, 12, 14, ?",
+    "options": [
+      "18",
+      "16",
+      "20",
+      "14"
+    ],
+    "answer": "16",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "q_reas_41",
+    "question": "Doctor is to Hospital as Teacher is to ?",
+    "options": [
+      "Class",
+      "Student",
+      "Book",
+      "School"
+    ],
+    "answer": "School",
+    "difficulty": "Hard"
+  },
+  {
+    "id": "q_reas_42",
+    "question": "Find the next number in the series: 5, 8, 11, 14, ?",
+    "options": [
+      "14",
+      "17",
+      "23",
+      "20"
+    ],
+    "answer": "17",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "q_reas_43",
+    "question": "Find the next letter in the series: B, D, F, H, ?",
+    "options": [
+      "I",
+      "L",
+      "J",
+      "K"
+    ],
+    "answer": "J",
+    "difficulty": "Easy"
+  },
+  {
+    "id": "q_reas_44",
+    "question": "Find the next number in the series: 8, 10, 12, 14, ?",
+    "options": [
+      "16",
+      "18",
+      "14",
+      "20"
+    ],
+    "answer": "16",
+    "difficulty": "Medium"
+  },
+  {
+    "id": "q_reas_45",
+    "question": "Find the next number in the series: 5, 10, 15, 20, ?",
+    "options": [
+      "20",
+      "25",
+      "35",
+      "30"
+    ],
+    "answer": "25",
+    "difficulty": "Hard"
+  }
+]
